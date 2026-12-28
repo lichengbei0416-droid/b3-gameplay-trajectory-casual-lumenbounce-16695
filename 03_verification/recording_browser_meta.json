@@ -1,0 +1,109 @@
+{
+  "browser_engine": "Chromium (via Tabbit Playwright)",
+  "console_errors": 0,
+  "page_errors": 0,
+  "http_4xx_5xx": 0,
+  "total_aligned_events": 601,
+  "runs": [
+    {
+      "run_id": "run_01",
+      "steps": 63,
+      "final_status": "victory",
+      "final_score": 25370,
+      "shots_left": 14,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 12.8,
+      "mp4_bytes": 142434
+    },
+    {
+      "run_id": "run_02",
+      "steps": 63,
+      "final_status": "victory",
+      "final_score": 25430,
+      "shots_left": 16,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 12.8,
+      "mp4_bytes": 148319
+    },
+    {
+      "run_id": "run_03",
+      "steps": 18,
+      "final_status": "defeat",
+      "final_score": 360,
+      "shots_left": 0,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 3.8,
+      "mp4_bytes": 29793
+    },
+    {
+      "run_id": "run_04",
+      "steps": 67,
+      "final_status": "victory",
+      "final_score": 25370,
+      "shots_left": 14,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 13.6,
+      "mp4_bytes": 144487
+    },
+    {
+      "run_id": "run_05",
+      "steps": 65,
+      "final_status": "victory",
+      "final_score": 31010,
+      "shots_left": 14,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 13.2,
+      "mp4_bytes": 145454
+    },
+    {
+      "run_id": "run_06",
+      "steps": 63,
+      "final_status": "victory",
+      "final_score": 25370,
+      "shots_left": 14,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 12.8,
+      "mp4_bytes": 148090
+    },
+    {
+      "run_id": "run_07",
+      "steps": 66,
+      "final_status": "victory",
+      "final_score": 30650,
+      "shots_left": 2,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 13.4,
+      "mp4_bytes": 144821
+    },
+    {
+      "run_id": "run_08",
+      "steps": 68,
+      "final_status": "victory",
+      "final_score": 25400,
+      "shots_left": 14,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 13.8,
+      "mp4_bytes": 147418
+    },
+    {
+      "run_id": "run_09",
+      "steps": 63,
+      "final_status": "victory",
+      "final_score": 25430,
+      "shots_left": 16,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 12.8,
+      "mp4_bytes": 155058
+    },
+    {
+      "run_id": "run_10",
+      "steps": 65,
+      "final_status": "victory",
+      "final_score": 31130,
+      "shots_left": 18,
+      "mp4_codec": "h264",
+      "mp4_duration_s": 13.2,
+      "mp4_bytes": 143470
+    }
+  ]
+}
