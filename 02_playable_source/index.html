@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LumenBounce 棱光弹珠 · Trajectory Anchor</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hdr">
+      <div>
+        <span class="tag">B3 休闲游玩轨迹锚点 · v1.0.0</span>
+        <h1>LumenBounce 棱光弹珠</h1>
+      </div>
+      <div class="stats">
+        <div><span>对局</span><strong id="hud-run">run_01</strong></div>
+        <div><span>得分</span><strong id="hud-score">0</strong></div>
+        <div><span>波次</span><strong id="hud-wave">1/4</strong></div>
+        <div><span>剩余弹珠</span><strong id="hud-shots">32</strong></div>
+        <div><span>连击</span><strong id="hud-combo">x1</strong></div>
+        <div><span>状态</span><strong id="hud-status">playing</strong></div>
+      </div>
+    </header>
+    <main class="main">
+      <aside class="side">
+        <label for="run-select">休闲场景对局（10 局）</label>
+        <select id="run-select"></select>
+        <div class="btns">
+          <button id="btn-fire" class="primary">直射弹珠 (Col 2)</button>
+          <button id="btn-rot1">旋转左镜面 (#13)</button>
+          <button id="btn-rot2">旋转右镜面 (#16)</button>
+          <button id="btn-undo">撤回镜面</button>
+          <button id="btn-boost">激活棱镜 x2</button>
+        </div>
+        <div id="info" class="info">支持手动点击与 window.__LUMEN__ 确定性零误差重放。</div>
+      </aside>
+      <section class="canvas-box">
+        <canvas id="stage" width="640" height="400"></canvas>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
